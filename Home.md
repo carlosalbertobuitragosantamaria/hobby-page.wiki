@@ -154,3 +154,65 @@ To end, we just need to grab an element from our HTML and call our function ther
 ```javascript
 document.querySelector('.classNameHere').innerHTML = formattedDate();
 ```
+
+## Main Content
+
+The main content is organised in sections or cards. Each card contains a picture and some text. 
+
+```javascript
+<div class='card music__card'>
+    <div class='img_container'>
+	<img class='card__img' alt='' src="">
+    </div>
+    <div class='card__paragraph'>
+	<p >...
+        </p>
+    </div>
+</div>
+```
+
+On mobile view not much needs to be done regarding layout. Content is displayed vertically, picture first and text below. 
+
+On desktop view I chose to use `flexbox` on the `.card` element, that is, the container for each of the cards:
+
+```javascript
+@media screen and (min-width: 800px) {
+    .card {
+        display: flex;	
+    }
+}
+```
+What happens here is that on screens past 800px wide the text shifts to the right side of the picture.
+
+We still have the cards displayed vertically, but we're making use of a wider screen but placing the text to one side.
+
+Note that the default behaviour of `display: flex` is row, so the elements inside the `.card`  element will be displayed in a row.
+
+## Footer
+
+The footer is a simple list: 
+
+```javascript
+<footer class='footer'>
+    <h2 class='footer__title'>Why Hobbies Are Important</h2>
+
+    <ul class='footer__list'>
+	<li class='footer__list_item'>...</li>
+
+	<li class='footer__list_item'>...<li>
+			
+        ...
+    </ul>
+</footer>
+```
+
+I think it's worth mentioning though because here I used a feature I didn't know about:
+
+```javascript
+@media screen and (min-width: 800px) {
+    .footer__list {
+        columns: 3;
+    }
+}
+```
+Again, when the width of the screen is considerable (>= 800px), the list will be displayed in 3 columns.
