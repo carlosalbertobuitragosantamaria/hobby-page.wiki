@@ -22,4 +22,6 @@ The date is wrapped in a `<span>` tag.
 
 ### new Date()
 
-When `new Date()` is called is returns an object. for example
+When `new Date()` is called is returns an object. for example:
+
+`Sun Mar 26 2023 12:34:09 GMT+0100 (British Summer Time)`
